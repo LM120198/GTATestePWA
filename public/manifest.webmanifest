@@ -1,0 +1,18 @@
+{
+  "name": "Nova Aurora — Mundo Aberto",
+  "short_name": "Nova Aurora",
+  "description": "Jogo 3D de mundo aberto em uma cidade brasileira fictícia. Vertical Slice v0.4.",
+  "id": "nova-aurora",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#081014",
+  "theme_color": "#081014",
+  "lang": "pt-BR",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
